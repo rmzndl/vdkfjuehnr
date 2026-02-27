@@ -1,0 +1,125 @@
+.main-text,.main-text p{
+    padding-left:0;
+    text-align:center
+
+}
+.main-text{
+    position:absolute;
+    top:0;
+    width:100%;
+    color:#fff;
+    padding-top:260px;
+line-height: 1.1;
+}
+.main-text p{
+    font-family:DNFForgedBlade!important
+}
+.main-text1:after{
+    
+}
+.main-text .main-text2:after{
+    content: url(https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgYCswxc1E5tg9Mof83RsRAZiEuDhLAhJYz1cLVSGRgNz-WdYN58-YDAM9oG5YwOQQ7ujKvPdtZBgv_DR88Q9rK8ZdZB3MpZI85BLr5Bl1-lcmFcF5V83QCcnnfSSiYr3RSqLxm0MrCwiF_6m3C9N9fGEe0vaOeWt1jfHr0fBbwl2dGgIKRNfFBWh2d7c8/s16000/%EB%A6%B0%EB%8D%B8%EB%A1%9C%EA%B3%A02.webp);
+    font-size: 51px;
+    text-shadow: #C38B61 1px 1px, #000 0px 0px, #000 1px 1px, #000 2px 2px, #000 3px 3px, #C38B61 4px 4px, #000 5px 5px;
+    color: #FAECC5;
+
+   filter: brightness(1) contrast(1.4) drop-shadow(2px 4px 6px #13012b);
+
+}
+
+
+.main-date {
+margin-top:0px;
+}
+
+.main-date span{
+
+    font-size:38px;
+    color:#fff;
+
+    word-break:keep-all;
+    word-wrap:break-word;
+
+   font-weight:bold;
+filter: drop-shadow(1px 5px 5px #000);
+    text-shadow: 0 0 black;
+
+}
+
+
+.section-promotion{
+    top:0;
+}
+.section-promotion .section-promotion__list{
+    height:700px!important
+}
+
+.section-promotion .section-promotion__list li{
+ top:-150px;
+}
+
+
+
+@media screen and (max-width:1024px){
+.main-text,.main-text p{
+
+}
+    .main-text{
+        padding-top:0px !important;
+    }
+.main-text1 {
+
+}
+	.main-text1:after{
+	font-size:20px;	
+}
+    .main-text .main-text2:after {
+       position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        zoom: 50%;
+        font-size: 50px;
+        top: -50px;
+}
+
+.main-date {
+padding-top: 150px;
+}
+	.main-date span{
+font-size:15px;
+}
+    .section-promotion .section-promotion__list{
+        height:215px!important
+    }
+.section-promotion .section-promotion__list li{
+top:0px;
+}
+    .section-promotion{
+       top: 0 !important;
+        padding-top: 90px !important;
+    }
+    #showsidebar1 img,#showsidebar2 img ,#showsidebar3 img{
+        height:100px!important
+    }
+	#showsidebar3{
+        bottom:36%!important
+    }
+    #showsidebar2{
+        bottom:22%!important
+    }
+    #showsidebar1{
+        bottom:8%!important
+    }
+}
+
+.main-notice-text {
+    text-align: center;
+    font-size: 1.9rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+        background: linear-gradient(180deg, #ffffff 0%, #efe6ff 25%, #c4a4f9 55%, #b78cff 80%, #3a0080 100%);
+-webkit-background-clip: text;
+background-clip: text;
+color: transparent;
+
+}
